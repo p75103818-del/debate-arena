@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Debate Arena</string>
+    <string name="title_activity_main">Debate Arena</string>
+    <string name="package_name">com.debatearena.app</string>
+    <string name="custom_url_scheme">com.debatearena.app</string>
+</resources>

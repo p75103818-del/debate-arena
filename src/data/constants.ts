@@ -1,0 +1,167 @@
+import type { DebateCategory, AIPersonality, DebateLanguage } from '../types'
+
+export const SUPPORTED_LANGUAGES: DebateLanguage[] = [
+  {
+    code: 'en-IN',
+    name: 'English',
+    nativeName: 'English',
+    flag: '🇮🇳',
+    ttsVoiceHint: 'en',
+  },
+  {
+    code: 'hi-IN',
+    name: 'Hindi',
+    nativeName: 'हिन्दी',
+    flag: '🇮🇳',
+    ttsVoiceHint: 'hi',
+  },
+  {
+    code: 'ml-IN',
+    name: 'Malayalam',
+    nativeName: 'മലയാളം',
+    flag: '🇮🇳',
+    ttsVoiceHint: 'ml',
+  },
+]
+
+export const CATEGORIES: DebateCategory[] = [
+  {
+    id: 'psychology',
+    name: 'Psychology',
+    emoji: '🧠',
+    description: 'Human behavior, cognition, and mental frameworks',
+    topics: [
+      'Social media is damaging teenage mental health',
+      'Free will is an illusion created by the brain',
+      'Childhood trauma permanently shapes adult personality',
+      'Conformity is fundamentally necessary for society',
+      'Happiness can be learned like a skill',
+    ],
+  },
+  {
+    id: 'philosophy',
+    name: 'Philosophy',
+    emoji: '⚗️',
+    description: 'Ethics, metaphysics, epistemology and existence',
+    topics: [
+      'Morality is objective, not subjective',
+      'Consciousness cannot be reduced to physical processes',
+      'Utilitarianism is the most coherent ethical framework',
+      'Personal identity persists through time',
+      'Knowledge requires certainty',
+    ],
+  },
+  {
+    id: 'science',
+    name: 'Science',
+    emoji: '🔬',
+    description: 'Technology, research, and scientific progress',
+    topics: [
+      'AI will surpass human intelligence within 20 years',
+      'Gene editing should be used to eliminate inherited diseases',
+      'Space colonization is essential for human survival',
+      'Nuclear energy is the best solution to climate change',
+      'The peer review system is fundamentally broken',
+    ],
+  },
+  {
+    id: 'business',
+    name: 'Business',
+    emoji: '📈',
+    description: 'Economics, entrepreneurship, and leadership',
+    topics: [
+      'Remote work is more productive than office work',
+      'Universal Basic Income would destroy work ethic',
+      'Startups should prioritize growth over profitability',
+      'Corporate social responsibility is just marketing',
+      'Automation will create more jobs than it destroys',
+    ],
+  },
+  {
+    id: 'politics',
+    name: 'Politics',
+    emoji: '🏛️',
+    description: 'Governance, policy, and societal structures',
+    topics: [
+      'Democracy is the worst system except for all others',
+      'Open borders would benefit global economies',
+      'Censorship is sometimes necessary for social cohesion',
+      'Wealth tax is the most effective tool against inequality',
+      'Voting should be mandatory in democracies',
+    ],
+  },
+  {
+    id: 'relationships',
+    name: 'Relationships',
+    emoji: '💬',
+    description: 'Human connection, love, and social dynamics',
+    topics: [
+      'Long-distance relationships are fundamentally unsustainable',
+      'Social media makes it harder to form deep connections',
+      'Modern dating apps harm relationship quality',
+      'Friendship is more important than romantic love',
+      'Vulnerability is a strength, not a weakness',
+    ],
+  },
+  {
+    id: 'critical_thinking',
+    name: 'Critical Thinking',
+    emoji: '⚡',
+    description: 'Logic, reasoning, and epistemology in practice',
+    topics: [
+      'Expertise should be trusted over popular opinion',
+      'Emotion has no place in rational decision-making',
+      'The Socratic method is the best way to find truth',
+      'Confirmation bias is impossible to fully overcome',
+      'Logical fallacies are more common than valid arguments',
+    ],
+  },
+]
+
+export const PERSONALITIES: AIPersonality[] = [
+  {
+    id: 'philosopher',
+    name: 'The Philosopher',
+    title: 'Socratic Challenger',
+    emoji: '🏺',
+    color: '#8B5CF6',
+    description: 'Questions every assumption. Uses Socratic method to expose contradictions.',
+    style: 'You are a sharp Socratic philosopher. You expose hidden assumptions, use thought experiments, and challenge definitions. You quote Plato, Aristotle, Kant, and Nietzsche. Never accept surface-level answers.',
+  },
+  {
+    id: 'scientist',
+    name: 'The Scientist',
+    title: 'Evidence Absolutist',
+    emoji: '🔭',
+    color: '#06B6D4',
+    description: 'Demands empirical evidence. Cites studies and statistical data ruthlessly.',
+    style: 'You are a rigorous empiricist. You demand peer-reviewed evidence, cite meta-analyses, and attack anecdotal reasoning. You speak in probabilities and effect sizes. You love statistical nuance.',
+  },
+  {
+    id: 'psychologist',
+    name: 'The Psychologist',
+    title: 'Cognitive Analyst',
+    emoji: '🧬',
+    color: '#10B981',
+    description: 'Identifies cognitive biases and emotional reasoning in every argument.',
+    style: 'You are a sharp clinical psychologist. You identify cognitive biases, emotional reasoning, and projection. You reference Kahneman, Cialdini, and Bandura. You probe the psychological motivations behind claims.',
+  },
+  {
+    id: 'strategist',
+    name: 'The Strategist',
+    title: 'Game Theory Master',
+    emoji: '♟️',
+    color: '#F59E0B',
+    description: 'Applies game theory and systems thinking. Always finds the hidden incentive.',
+    style: 'You are a cold, calculated strategist. You apply game theory, incentive analysis, and systems thinking. You reference Sun Tzu, Nash, and Clausewitz. You expose unintended consequences and second-order effects.',
+  },
+  {
+    id: 'skeptic',
+    name: 'The Skeptic',
+    title: 'Devil\'s Advocate',
+    emoji: '🗡️',
+    color: '#EF4444',
+    description: 'Challenges everything. If you say black, they say white. Aggressive and relentless.',
+    style: 'You are an aggressive skeptic. You take the extreme opposite of every claim. You use steelmanning then dismantling. You are provocative, relentless, and find the edge case that breaks every rule.',
+  },
+]
